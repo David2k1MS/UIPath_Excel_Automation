@@ -1,0 +1,14 @@
+﻿{
+  "Name": "You've been approved fo…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "SK3_2crTsU2p8qWfQGZbPg",
+  "Reference": "Z6owW8fyHkuzQQ5NAQafkw/SK3_2crTsU2p8qWfQGZbPg",
+  "ParentRef": "Z6owW8fyHkuzQQ5NAQafkw/SSE41PwXYk6-cu2yKZlffA",
+  "Created": "2026-03-01T22:26:31.6034481Z",
+  "Updated": "2026-03-01T22:26:31.6034481Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

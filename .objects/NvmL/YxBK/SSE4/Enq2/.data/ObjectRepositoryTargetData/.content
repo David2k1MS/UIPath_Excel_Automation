@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tIe35SmHFU-nv2ZZ_mQbCQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/loans/result/69a49a3bc642ea2b923d9cf1/8/true" CVScreenId="1f9f4b0b-30f2-4fc8-bc83-7f3d58c46309" CvElementArea="743, 602, 239, 54" CvTextArea="765, 620, 193, 19" CvTextArgument="Apply For Another Loan" CvType="Button" DesignTimeRectangle="744, 604, 236, 50" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='applyForNewLoanButton' tag='BUTTON' /&gt;" Guid="e7d12870-1a79-4633-8abb-88253cbb221f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank-Loan result' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c0078f97a7d148c22af0bcde6b4c0c04.jpg" xmlns="">0jihvTXEsp0CbFioe9wxE0Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

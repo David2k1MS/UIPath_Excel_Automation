@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VZqOXGgX9UujMiQ968NajA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/loans/result/69a49df1c642ea2b923d9d0c/9/true" CVScreenId="a652e56a-eda6-416c-bb0d-52526dbcbeab" CvTextArea="843, 319, 248, 53" CvTextArgument="Congrats!" CvType="Text" DesignTimeRectangle="372, 312, 1192, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" Guid="5b59f3d4-894b-4805-951a-b4887de36f2b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank-Loan result' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a652e56a-eda6-416c-bb0d-52526dbcbeab" CvTextArea="510, 382, 912, 37" CvTextArgument="You've been approved for a loan with UiBank!" CvType="Text" DesignTimeRectangle="372, 378, 1192, 48" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='H1' class='text-center text-white' aaname=' You&amp;apos;ve been approved for a loan with UiBank! ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='You&amp;apos;ve been approved for a loan with UiBank!' /&gt;" Guid="b1c85157-34a5-4436-a2bc-3db0687f153b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="81e1448b64c7a39f449eea0a7cf35cce.jpg" xmlns="">084cnYJQEQUGcnU_5nacONA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

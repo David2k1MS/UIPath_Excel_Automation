@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome UiBank-Loan Apply",
+  "Type": "App",
+  "Id": "NvmLjoEPjEm1LP5As1Y4Dg",
+  "Reference": "Z6owW8fyHkuzQQ5NAQafkw/NvmLjoEPjEm1LP5As1Y4Dg",
+  "Created": "2026-03-01T19:39:05.1084362Z",
+  "Updated": "2026-03-01T19:39:05.1084362Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

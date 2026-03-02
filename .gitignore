@@ -1,0 +1,6 @@
+.vs/
+.project/
+.nuget/
+packages/
+*.local
+*.log

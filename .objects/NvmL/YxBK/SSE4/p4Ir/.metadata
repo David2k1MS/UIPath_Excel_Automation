@@ -1,0 +1,14 @@
+﻿{
+  "Name": "9% APR",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "p4IrHI_OeECDFvn_cYXxlQ",
+  "Reference": "Z6owW8fyHkuzQQ5NAQafkw/p4IrHI_OeECDFvn_cYXxlQ",
+  "ParentRef": "Z6owW8fyHkuzQQ5NAQafkw/SSE41PwXYk6-cu2yKZlffA",
+  "Created": "2026-03-01T20:17:02.6233507Z",
+  "Updated": "2026-03-01T20:17:02.6233507Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Current Yearly Income (…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "LZ4nz_7ES0GGwU4Jt0xpDA",
+  "Reference": "Z6owW8fyHkuzQQ5NAQafkw/LZ4nz_7ES0GGwU4Jt0xpDA",
+  "ParentRef": "Z6owW8fyHkuzQQ5NAQafkw/SSE41PwXYk6-cu2yKZlffA",
+  "Created": "2026-03-01T19:50:21.7309683Z",
+  "Updated": "2026-03-01T19:50:21.7309683Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

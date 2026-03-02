@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Apply For Another Loan",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Enq2lcUSIUirIzLyndC8aw",
+  "Reference": "Z6owW8fyHkuzQQ5NAQafkw/Enq2lcUSIUirIzLyndC8aw",
+  "ParentRef": "Z6owW8fyHkuzQQ5NAQafkw/SSE41PwXYk6-cu2yKZlffA",
+  "Created": "2026-03-01T19:58:54.5220247Z",
+  "Updated": "2026-03-01T19:58:54.5220247Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
